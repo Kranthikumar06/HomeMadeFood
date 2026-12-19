@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Homemade Food Items — Pickles, Chekodi, Laddus &amp; Pulihora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>Homemade, like it <em>should</em> taste.</h1>
+        <p>Four favourites from a home kitchen — fiery pickles, crunchy chekodi, soft laddus and tangy pulihora. Made in small batches, the way they're made for family.</p>
+        <nav class="hero-links" aria-label="Jump to an item">
+          <a href="#pickles">Pickles</a>
+          <a href="#chekodi">Chekodi</a>
+          <a href="#laddus">Laddus</a>
+          <a href="#pulihora">Pulihora</a>
+          <a class="whatsapp" href="#menu-heading">Start your order</a>
+        </nav>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/images/pulihora.jpg" alt="Pulihora — golden tamarind rice with peanuts and red chillies, served on a banana leaf" />
+      </div>
+    </div>
+    <div class="hero-strip">
+      <span>Small batches</span><span>Home kitchen</span><span>Spicy, sweet, crunchy &amp; tangy</span><span>Prices from ₹99</span><span>Order &amp; delivery location on WhatsApp</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="menu-heading">
+    <h2 id="menu-heading">What's on the menu</h2>
+    <p class="lede">Just these four, done properly — with prices on every item. Tap a taste to narrow it down, add what you'd like, then send your order and delivery location on WhatsApp.</p>
+
+    <div class="filters" role="group" aria-label="Filter by taste">
+      <button type="button" data-filter="all" aria-pressed="true">Everything</button>
+      <button type="button" data-filter="spicy" aria-pressed="false">Spicy</button>
+      <button type="button" data-filter="sweet" aria-pressed="false">Sweet</button>
+      <button type="button" data-filter="crunchy" aria-pressed="false">Crunchy</button>
+      <button type="button" data-filter="tangy" aria-pressed="false">Tangy</button>
+    </div>
+
+    <div class="grid" id="menu">
+      <article class="card" id="pickles" data-tastes="spicy tangy">
+        <figure>
+          <img src="assets/images/pickle.jpg" alt="Mango pickle pieces coated in red chilli and mustard spice, in a traditional ceramic jar" loading="lazy" />
+          <span class="badge">Fiery &amp; tangy</span>
+        </figure>
+        <div class="card-body">
+          <p class="sub">Avakaya style</p>
+          <h3>Pickles</h3>
+          <p>Bold, oil-rich pickle in the Andhra tradition — raw mango folded through chilli, mustard and spice until every piece carries the heat. A spoonful lifts a whole plate of rice and dal.</p>
+          <div class="tags"><span>Chilli</span><span>Mustard</span><span>Raw mango</span><span>Sesame oil</span></div>
+          <div class="price-row"><span class="price">₹299</span><span class="price-unit">per 500 g jar</span></div>
+          <p class="pair"><strong>Best with:</strong> hot rice, curd rice, dosa and idli.</p>
+          <div class="card-actions">
+            <button type="button" class="add" data-add="Pickles">Add to order</button>
+            <span class="in-list" data-count="Pickles" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="chekodi" data-tastes="crunchy spicy">
+        <figure>
+          <img src="assets/images/chekodi.jpg" alt="A glass bowl piled high with golden chekodi — crisp rice-flour rings" loading="lazy" />
+          <span class="badge">Crunchy snack</span>
+        </figure>
+        <div class="card-body">
+          <p class="sub">Chegodilu</p>
+          <h3>Chekodi</h3>
+          <p>Golden rice-flour rings, rolled by hand and fried until crisp. Light, savoury and dangerously easy to keep eating — the classic tea-time crunch.</p>
+          <div class="tags"><span>Rice flour</span><span>Sesame</span><span>Ajwain</span><span>Hand-rolled</span></div>
+          <div class="price-row"><span class="price">₹149</span><span class="price-unit">per 250 g pack</span></div>
+          <p class="pair"><strong>Best with:</strong> evening chai, travel tins and movie nights.</p>
+          <div class="card-actions">
+            <button type="button" class="add" data-add="Chekodi">Add to order</button>
+            <span class="in-list" data-count="Chekodi" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="laddus" data-tastes="sweet">
+        <figure>
+          <img src="assets/images/laddus.jpg" alt="A brass plate of round golden laddus" loading="lazy" />
+          <span class="badge">Sweet</span>
+        </figure>
+        <div class="card-body">
+          <p class="sub">Festival sweet</p>
+          <h3>Laddus</h3>
+          <p>Soft, golden laddus rolled while warm so they hold together and melt as you bite. The sweet that shows up at every celebration — and disappears first.</p>
+          <div class="tags"><span>Ghee</span><span>Cardamom</span><span>Rolled by hand</span></div>
+          <div class="price-row"><span class="price">₹249</span><span class="price-unit">per 500 g box</span></div>
+          <p class="pair"><strong>Best with:</strong> festivals, gifting and after-meal sweet cravings.</p>
+          <div class="card-actions">
+            <button type="button" class="add" data-add="Laddus">Add to order</button>
+            <span class="in-list" data-count="Laddus" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="pulihora" data-tastes="tangy spicy">
+        <figure>
+          <img src="assets/images/pulihora.jpg" alt="Pulihora tamarind rice with peanuts, curry leaves and dried red chillies on a banana leaf" loading="lazy" />
+          <span class="badge">Tangy rice</span>
+        </figure>
+        <div class="card-body">
+          <p class="sub">Tamarind rice</p>
+          <h3>Pulihora</h3>
+          <p>Rice tossed through a tangy tamarind tempering with peanuts, curry leaves and dried red chillies. Bright, nutty and satisfying on its own — no side dish needed.</p>
+          <div class="tags"><span>Tamarind</span><span>Peanuts</span><span>Curry leaves</span><span>Turmeric</span></div>
+          <div class="price-row"><span class="price">₹99</span><span class="price-unit">per serving</span></div>
+          <p class="pair"><strong>Best with:</strong> lunch boxes, picnics and temple-style meals.</p>
+          <div class="card-actions">
+            <button type="button" class="add" data-add="Pulihora">Add to order</button>
+            <span class="in-list" data-count="Pulihora" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="order-heading">
+    <h2 id="order-heading">How to order</h2>
+    <p class="lede">No checkout, no fuss — build your order here and send it, with your delivery location, straight to WhatsApp.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Pick your items</h3><p>Add pickles, chekodi, laddus or pulihora to your order list above.</p></div>
+      <div class="step"><div class="num">2</div><h3>Add delivery details</h3><p>Open your order, set the quantities, add your name, phone, address and PIN code, and tap “Use my current location” so we can find you easily.</p></div>
+      <div class="step"><div class="num">3</div><h3>Send on WhatsApp</h3><p>Tap “Send on WhatsApp”, then press Send inside WhatsApp — your order reaches <strong>+91 89196 71047</strong> right away with items, total, address and a Google Maps link to your location, so we can start preparing and deliver to you.</p></div>
+    </div>
+
+    <div class="note">
+      <div class="mark" aria-hidden="true">“</div>
+      <div>
+        <p>Everything here is made at home, in small batches — so quantities are limited and items are prepared fresh when you ask.</p>
+        <p>Prices are listed on each item. When you press Send in WhatsApp, we receive your items and delivery location immediately and will confirm availability and delivery time at +91 89196 71047.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><strong>Homemade Food Items</strong> — pickles · chekodi · laddus · pulihora</span>
+    <span>Made at home, in small batches. &nbsp;<a href="#menu-heading">Order on WhatsApp: +91 89196 71047</a></span>
+  </div>
+</footer>
+
+<div class="tray" aria-live="polite">
+  <div class="tray-inner">
+    <span class="summary" id="tray-summary">Your order list is empty — add something tasty.</span>
+    <button type="button" class="clear" id="tray-clear" hidden>Clear</button>
+    <button type="button" class="view" id="tray-view" disabled>View order</button>
+  </div>
+</div>
+
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet">
+    <h2 id="sheet-title">Your order</h2>
+    <p class="lede">Adjust quantities, add your delivery details and location, then send it on WhatsApp — we'll see your order right away and start preparing it.</p>
+    <div id="sheet-lines"></div>
+    <div class="total-row" id="total-row" hidden><span>Estimated total</span><span class="total-amount" id="total-amount"></span></div>
+    <div class="form-grid">
+      <div>
+        <label for="buyer-name">Your name <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="buyer-name" placeholder="e.g. Priya" autocomplete="name" required />
+      </div>
+      <div>
+        <label for="buyer-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+        <input type="tel" id="buyer-phone" placeholder="e.g. 98765 43210" autocomplete="tel" inputmode="tel" />
+      </div>
+    </div>
+    <label for="delivery-address">Delivery address <span class="req" aria-hidden="true">*</span></label>
+    <textarea id="delivery-address" placeholder="House / flat number, street, area and city" autocomplete="street-address"></textarea>
+    <div class="form-grid">
+      <div>
+        <label for="landmark">Landmark (optional)</label>
+        <input type="text" id="landmark" placeholder="e.g. Near the bus stop" />
+      </div>
+      <div>
+        <label for="pincode">PIN code <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="pincode" placeholder="e.g. 500001" autocomplete="postal-code" inputmode="numeric" maxlength="6" />
+      </div>
+    </div>
+    <div class="location-box">
+      <p>Share your delivery location</p>
+      <div class="location-actions">
+        <button type="button" class="location-btn" id="location-btn">Use my current location</button>
+        <button type="button" class="location-remove" id="location-remove" hidden>Remove location</button>
+      </div>
+      <p class="location-status" id="location-status" aria-live="polite" hidden></p>
+      <label for="maps-link">Or paste a Google Maps link (optional)</label>
+      <input type="url" id="maps-link" placeholder="Paste your Google Maps link here" inputmode="url" />
+      <p class="hint">Your phone will ask for permission. The location is only added as a Google Maps link in the WhatsApp message you send — nothing is sent until you tap “Send on WhatsApp” and press Send inside WhatsApp.</p>
+    </div>
+    <p class="form-error" id="form-error" role="alert" hidden></p>
+    <label for="message">Message to send</label>
+    <textarea id="message" readonly></textarea>
+    <div class="sheet-actions">
+      <a class="whatsapp-send" id="whatsapp-btn" href="https://wa.me/918919671047" target="_blank" rel="noopener">Send on WhatsApp</a>
+      <button type="button" class="copy" id="copy-btn">Copy message</button>
+      <button type="button" class="close" id="close-btn">Keep browsing</button>
+      <span class="copied" id="copied-note" aria-live="polite"></span>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/script.js"></script>
+</body>
+</html>
