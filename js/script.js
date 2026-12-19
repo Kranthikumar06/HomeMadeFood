@@ -24,8 +24,6 @@
   var locationStatus = document.getElementById("location-status");
   var formError = document.getElementById("form-error");
   var customerLocation = null;
-  var msgEl = document.getElementById("message");
-  var copiedNote = document.getElementById("copied-note");
   var totalRow = document.getElementById("total-row");
   var totalAmount = document.getElementById("total-amount");
   var whatsappBtn = document.getElementById("whatsapp-btn");
@@ -115,10 +113,10 @@
     }
     parts.push("");
     parts.push("Please confirm my order and let me know when it will be delivered. Thank you!");
-    msgEl.value = parts.join("\n");
+    var message = parts.join("\n");
     totalRow.hidden = total() === 0;
     totalAmount.textContent = rupees(grandTotal());
-    whatsappBtn.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msgEl.value);
+    whatsappBtn.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(message);
   }
 
   document.querySelectorAll("[data-add]").forEach(function(btn){
@@ -134,7 +132,6 @@
   });
 
   viewBtn.addEventListener("click", function(){
-    copiedNote.textContent = "";
     renderSheet();
     if (typeof dialog.showModal === "function") dialog.showModal();
     else dialog.setAttribute("open", "");
@@ -248,18 +245,6 @@
     locationStatus.hidden = true;
     locationStatus.textContent = "";
     renderSheet();
-  });
-
-  document.getElementById("copy-btn").addEventListener("click", function(){
-    if (!validateOrder()) return;
-    var done = function(){ copiedNote.textContent = "Copied — paste it into your chat."; };
-    if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(msgEl.value).then(done, function(){
-        msgEl.select(); document.execCommand("copy"); done();
-      });
-    } else {
-      msgEl.select(); document.execCommand("copy"); done();
-    }
   });
 
   document.querySelectorAll("[data-filter]").forEach(function(btn){
